@@ -1,0 +1,119 @@
+substrate,uniprot_id,group_id,enzyme,cleavage_label,anchor_bond,candidate_bond,distance_from_anchor,p1,p1_prime,window_seq,window_size,label,source,positive_description
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,661,-10,I,K,ADRGLTTRPGSGLTNIKTEEISEVKMDAEFRH,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,662,-9,K,T,DRGLTTRPGSGLTNIKTEEISEVKMDAEFRHD,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,663,-8,T,E,RGLTTRPGSGLTNIKTEEISEVKMDAEFRHDS,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,664,-7,E,E,GLTTRPGSGLTNIKTEEISEVKMDAEFRHDSG,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,665,-6,E,I,LTTRPGSGLTNIKTEEISEVKMDAEFRHDSGY,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,666,-5,I,S,TTRPGSGLTNIKTEEISEVKMDAEFRHDSGYE,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,667,-4,S,E,TRPGSGLTNIKTEEISEVKMDAEFRHDSGYEV,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,668,-3,E,V,RPGSGLTNIKTEEISEVKMDAEFRHDSGYEVH,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,669,-2,V,K,PGSGLTNIKTEEISEVKMDAEFRHDSGYEVHH,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,670,-1,K,M,GSGLTNIKTEEISEVKMDAEFRHDSGYEVHHQ,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,beta,671,671,0,M,D,SGLTNIKTEEISEVKMDAEFRHDSGYEVHHQK,32,1,uniprot_feature,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,672,1,D,A,GLTNIKTEEISEVKMDAEFRHDSGYEVHHQKL,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,673,2,A,E,LTNIKTEEISEVKMDAEFRHDSGYEVHHQKLV,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,674,3,E,F,TNIKTEEISEVKMDAEFRHDSGYEVHHQKLVF,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,675,4,F,R,NIKTEEISEVKMDAEFRHDSGYEVHHQKLVFF,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,676,5,R,H,IKTEEISEVKMDAEFRHDSGYEVHHQKLVFFA,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,677,6,H,D,KTEEISEVKMDAEFRHDSGYEVHHQKLVFFAE,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,678,7,D,S,TEEISEVKMDAEFRHDSGYEVHHQKLVFFAED,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,679,8,S,G,EEISEVKMDAEFRHDSGYEVHHQKLVFFAEDV,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,680,9,G,Y,EISEVKMDAEFRHDSGYEVHHQKLVFFAEDVG,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,beta-secretase_671,beta-secretase,sampled_negative,671,681,10,Y,E,ISEVKMDAEFRHDSGYEVHHQKLVFFAEDVGS,32,0,sampled_local_negative,cleavage; by beta-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,677,-10,H,D,KTEEISEVKMDAEFRHDSGYEVHHQKLVFFAE,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,678,-9,D,S,TEEISEVKMDAEFRHDSGYEVHHQKLVFFAED,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,679,-8,S,G,EEISEVKMDAEFRHDSGYEVHHQKLVFFAEDV,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,680,-7,G,Y,EISEVKMDAEFRHDSGYEVHHQKLVFFAEDVG,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,681,-6,Y,E,ISEVKMDAEFRHDSGYEVHHQKLVFFAEDVGS,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,682,-5,E,V,SEVKMDAEFRHDSGYEVHHQKLVFFAEDVGSN,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,683,-4,V,H,EVKMDAEFRHDSGYEVHHQKLVFFAEDVGSNK,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,684,-3,H,H,VKMDAEFRHDSGYEVHHQKLVFFAEDVGSNKG,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,685,-2,H,Q,KMDAEFRHDSGYEVHHQKLVFFAEDVGSNKGA,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,686,-1,Q,K,MDAEFRHDSGYEVHHQKLVFFAEDVGSNKGAI,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,alpha,687,687,0,K,L,DAEFRHDSGYEVHHQKLVFFAEDVGSNKGAII,32,1,uniprot_feature,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,688,1,L,V,AEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIG,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,689,2,V,F,EFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGL,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,691,4,F,A,RHDSGYEVHHQKLVFFAEDVGSNKGAIIGLMV,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,692,5,A,E,HDSGYEVHHQKLVFFAEDVGSNKGAIIGLMVG,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,693,6,E,D,DSGYEVHHQKLVFFAEDVGSNKGAIIGLMVGG,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,694,7,D,V,SGYEVHHQKLVFFAEDVGSNKGAIIGLMVGGV,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,695,8,V,G,GYEVHHQKLVFFAEDVGSNKGAIIGLMVGGVV,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,696,9,G,S,YEVHHQKLVFFAEDVGSNKGAIIGLMVGGVVI,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,alpha-secretase_687,alpha-secretase,sampled_negative,687,697,10,S,N,EVHHQKLVFFAEDVGSNKGAIIGLMVGGVVIA,32,0,sampled_local_negative,cleavage; by alpha-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,680,-10,G,Y,EISEVKMDAEFRHDSGYEVHHQKLVFFAEDVG,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,681,-9,Y,E,ISEVKMDAEFRHDSGYEVHHQKLVFFAEDVGS,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,682,-8,E,V,SEVKMDAEFRHDSGYEVHHQKLVFFAEDVGSN,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,683,-7,V,H,EVKMDAEFRHDSGYEVHHQKLVFFAEDVGSNK,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,684,-6,H,H,VKMDAEFRHDSGYEVHHQKLVFFAEDVGSNKG,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,685,-5,H,Q,KMDAEFRHDSGYEVHHQKLVFFAEDVGSNKGA,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,686,-4,Q,K,MDAEFRHDSGYEVHHQKLVFFAEDVGSNKGAI,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,688,-2,L,V,AEFRHDSGYEVHHQKLVFFAEDVGSNKGAIIG,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,689,-1,V,F,EFRHDSGYEVHHQKLVFFAEDVGSNKGAIIGL,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,theta,690,690,0,F,F,FRHDSGYEVHHQKLVFFAEDVGSNKGAIIGLM,32,1,uniprot_feature,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,691,1,F,A,RHDSGYEVHHQKLVFFAEDVGSNKGAIIGLMV,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,692,2,A,E,HDSGYEVHHQKLVFFAEDVGSNKGAIIGLMVG,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,693,3,E,D,DSGYEVHHQKLVFFAEDVGSNKGAIIGLMVGG,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,694,4,D,V,SGYEVHHQKLVFFAEDVGSNKGAIIGLMVGGV,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,695,5,V,G,GYEVHHQKLVFFAEDVGSNKGAIIGLMVGGVV,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,696,6,G,S,YEVHHQKLVFFAEDVGSNKGAIIGLMVGGVVI,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,697,7,S,N,EVHHQKLVFFAEDVGSNKGAIIGLMVGGVVIA,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,698,8,N,K,VHHQKLVFFAEDVGSNKGAIIGLMVGGVVIAT,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,699,9,K,G,HHQKLVFFAEDVGSNKGAIIGLMVGGVVIATV,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,theta-secretase_690,theta-secretase,sampled_negative,690,700,10,G,A,HQKLVFFAEDVGSNKGAIIGLMVGGVVIATVI,32,0,sampled_local_negative,cleavage; by theta-secretase
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,701,-10,A,I,QKLVFFAEDVGSNKGAIIGLMVGGVVIATVIV,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,702,-9,I,I,KLVFFAEDVGSNKGAIIGLMVGGVVIATVIVI,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,703,-8,I,G,LVFFAEDVGSNKGAIIGLMVGGVVIATVIVIT,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,704,-7,G,L,VFFAEDVGSNKGAIIGLMVGGVVIATVIVITL,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,705,-6,L,M,FFAEDVGSNKGAIIGLMVGGVVIATVIVITLV,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,706,-5,M,V,FAEDVGSNKGAIIGLMVGGVVIATVIVITLVM,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,707,-4,V,G,AEDVGSNKGAIIGLMVGGVVIATVIVITLVML,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,708,-3,G,G,EDVGSNKGAIIGLMVGGVVIATVIVITLVMLK,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,709,-2,G,V,DVGSNKGAIIGLMVGGVVIATVIVITLVMLKK,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,710,-1,V,V,VGSNKGAIIGLMVGGVVIATVIVITLVMLKKK,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,gamma_site_1,711,711,0,V,I,GSNKGAIIGLMVGGVVIATVIVITLVMLKKKQ,32,1,uniprot_feature,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,712,1,I,A,SNKGAIIGLMVGGVVIATVIVITLVMLKKKQY,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,714,3,T,V,KGAIIGLMVGGVVIATVIVITLVMLKKKQYTS,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,715,4,V,I,GAIIGLMVGGVVIATVIVITLVMLKKKQYTSI,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,716,5,I,V,AIIGLMVGGVVIATVIVITLVMLKKKQYTSIH,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,717,6,V,I,IIGLMVGGVVIATVIVITLVMLKKKQYTSIHH,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,718,7,I,T,IGLMVGGVVIATVIVITLVMLKKKQYTSIHHG,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,719,8,T,L,GLMVGGVVIATVIVITLVMLKKKQYTSIHHGV,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_711,gamma-secretase,sampled_negative,711,721,10,V,M,MVGGVVIATVIVITLVMLKKKQYTSIHHGVVE,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 1
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,703,-10,I,G,LVFFAEDVGSNKGAIIGLMVGGVVIATVIVIT,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,704,-9,G,L,VFFAEDVGSNKGAIIGLMVGGVVIATVIVITL,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,705,-8,L,M,FFAEDVGSNKGAIIGLMVGGVVIATVIVITLV,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,706,-7,M,V,FAEDVGSNKGAIIGLMVGGVVIATVIVITLVM,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,707,-6,V,G,AEDVGSNKGAIIGLMVGGVVIATVIVITLVML,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,708,-5,G,G,EDVGSNKGAIIGLMVGGVVIATVIVITLVMLK,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,709,-4,G,V,DVGSNKGAIIGLMVGGVVIATVIVITLVMLKK,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,710,-3,V,V,VGSNKGAIIGLMVGGVVIATVIVITLVMLKKK,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,712,-1,I,A,SNKGAIIGLMVGGVVIATVIVITLVMLKKKQY,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,gamma_site_2,713,713,0,A,T,NKGAIIGLMVGGVVIATVIVITLVMLKKKQYT,32,1,uniprot_feature,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,714,1,T,V,KGAIIGLMVGGVVIATVIVITLVMLKKKQYTS,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,715,2,V,I,GAIIGLMVGGVVIATVIVITLVMLKKKQYTSI,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,716,3,I,V,AIIGLMVGGVVIATVIVITLVMLKKKQYTSIH,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,717,4,V,I,IIGLMVGGVVIATVIVITLVMLKKKQYTSIHH,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,718,5,I,T,IGLMVGGVVIATVIVITLVMLKKKQYTSIHHG,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,719,6,T,L,GLMVGGVVIATVIVITLVMLKKKQYTSIHHGV,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,721,8,V,M,MVGGVVIATVIVITLVMLKKKQYTSIHHGVVE,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,722,9,M,L,VGGVVIATVIVITLVMLKKKQYTSIHHGVVEV,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_713,gamma-secretase,sampled_negative,713,723,10,L,K,GGVVIATVIVITLVMLKKKQYTSIHHGVVEVD,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 2
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,710,-10,V,V,VGSNKGAIIGLMVGGVVIATVIVITLVMLKKK,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,712,-8,I,A,SNKGAIIGLMVGGVVIATVIVITLVMLKKKQY,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,714,-6,T,V,KGAIIGLMVGGVVIATVIVITLVMLKKKQYTS,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,715,-5,V,I,GAIIGLMVGGVVIATVIVITLVMLKKKQYTSI,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,716,-4,I,V,AIIGLMVGGVVIATVIVITLVMLKKKQYTSIH,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,717,-3,V,I,IIGLMVGGVVIATVIVITLVMLKKKQYTSIHH,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,718,-2,I,T,IGLMVGGVVIATVIVITLVMLKKKQYTSIHHG,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,719,-1,T,L,GLMVGGVVIATVIVITLVMLKKKQYTSIHHGV,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,gamma_site_3,720,720,0,L,V,LMVGGVVIATVIVITLVMLKKKQYTSIHHGVV,32,1,uniprot_feature,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,721,1,V,M,MVGGVVIATVIVITLVMLKKKQYTSIHHGVVE,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,722,2,M,L,VGGVVIATVIVITLVMLKKKQYTSIHHGVVEV,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,723,3,L,K,GGVVIATVIVITLVMLKKKQYTSIHHGVVEVD,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,724,4,K,K,GVVIATVIVITLVMLKKKQYTSIHHGVVEVDA,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,725,5,K,K,VVIATVIVITLVMLKKKQYTSIHHGVVEVDAA,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,726,6,K,Q,VIATVIVITLVMLKKKQYTSIHHGVVEVDAAV,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,727,7,Q,Y,IATVIVITLVMLKKKQYTSIHHGVVEVDAAVT,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,728,8,Y,T,ATVIVITLVMLKKKQYTSIHHGVVEVDAAVTP,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,729,9,T,S,TVIVITLVMLKKKQYTSIHHGVVEVDAAVTPE,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
+APP,P05067,gamma-secretase_720,gamma-secretase,sampled_negative,720,730,10,S,I,VIVITLVMLKKKQYTSIHHGVVEVDAAVTPEE,32,0,sampled_local_negative,cleavage; by gamma-secretase; site 3
